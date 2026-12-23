@@ -121,6 +121,23 @@ Clothify is a web-based billing and inventory management application designed fo
 - **Version:** 1.0.0
 - **Deployment:** Vercel
 
+## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Product Management
+![Products](screenshots/products.png)
+
+### Billing
+![Billing](screenshots/billing.png)
+
+### Returns & Exchanges
+![Returns](screenshots/returns.png)
+
+### Reports
+![Reports](screenshots/reports.png)
+
 ---
 
 Developed as a practical software project to simplify clothing shop billing and inventory management.
