@@ -1,0 +1,1 @@
+Clothify project screenshots
